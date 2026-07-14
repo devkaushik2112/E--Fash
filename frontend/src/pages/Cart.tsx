@@ -209,5 +209,3 @@ const Cart = () => {
 };
 
 export default Cart;
-
-// Made with Bob

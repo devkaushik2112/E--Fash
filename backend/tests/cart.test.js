@@ -297,5 +297,3 @@ describe('Cart API', () => {
     });
   });
 });
-
-// Made with Bob

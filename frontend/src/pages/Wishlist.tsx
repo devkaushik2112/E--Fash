@@ -61,5 +61,3 @@ const Wishlist = () => {
 };
 
 export default Wishlist;
-
-// Made with Bob

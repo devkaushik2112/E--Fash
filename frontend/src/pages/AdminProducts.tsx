@@ -523,5 +523,3 @@ const AdminProducts = () => {
 };
 
 export default AdminProducts;
-
-// Made with Bob

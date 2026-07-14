@@ -211,5 +211,3 @@ const Navbar = () => {
 };
 
 export default Navbar;
-
-// Made with Bob

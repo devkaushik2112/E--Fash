@@ -206,5 +206,3 @@ const Products = () => {
 };
 
 export default Products;
-
-// Made with Bob

@@ -44,5 +44,3 @@ export const useTheme = () => {
   }
   return context;
 };
-
-// Made with Bob

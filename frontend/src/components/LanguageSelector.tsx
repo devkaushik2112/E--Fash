@@ -115,5 +115,3 @@ const LanguageSelector = () => {
 };
 
 export default LanguageSelector;
-
-// Made with Bob

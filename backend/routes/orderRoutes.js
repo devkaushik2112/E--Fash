@@ -12,5 +12,3 @@ router.get('/:id', protect, orderController.getOrderById);
 router.put('/:id', protect, admin, orderController.updateOrderStatus);
 
 module.exports = router;
-
-// Made with Bob

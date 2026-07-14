@@ -456,5 +456,3 @@ const seedDatabase = async () => {
 };
 
 seedDatabase();
-
-// Made with Bob

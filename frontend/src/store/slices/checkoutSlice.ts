@@ -56,5 +56,3 @@ const checkoutSlice = createSlice({
 
 export const { setCartCheckout, setBuyNowCheckout, clearCheckout } = checkoutSlice.actions;
 export default checkoutSlice.reducer;
-
-// Made with Bob

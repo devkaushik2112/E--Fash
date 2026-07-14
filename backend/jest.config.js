@@ -28,5 +28,3 @@ module.exports = {
   resetMocks: true,
   restoreMocks: true,
 };
-
-// Made with Bob

@@ -20,5 +20,3 @@ router.patch('/products/:id/trending', adminController.toggleTrending);
 router.patch('/products/:id/status', adminController.toggleStatus);
 
 module.exports = router;
-
-// Made with Bob

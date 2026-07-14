@@ -156,5 +156,3 @@ const cartSlice = createSlice({
 
 export const { clearCartState } = cartSlice.actions;
 export default cartSlice.reducer;
-
-// Made with Bob

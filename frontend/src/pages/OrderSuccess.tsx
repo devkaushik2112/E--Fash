@@ -173,5 +173,3 @@ const OrderSuccess = () => {
 };
 
 export default OrderSuccess;
-
-// Made with Bob

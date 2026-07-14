@@ -172,5 +172,3 @@ describe('User API', () => {
     });
   });
 });
-
-// Made with Bob

@@ -429,5 +429,3 @@ const Checkout = () => {
 };
 
 export default Checkout;
-
-// Made with Bob

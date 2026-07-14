@@ -89,5 +89,3 @@ module.exports = {
   createTestProducts,
   getAuthHeader,
 };
-
-// Made with Bob

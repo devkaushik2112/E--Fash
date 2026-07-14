@@ -117,5 +117,3 @@ const wishlistSlice = createSlice({
 
 export const { clearWishlistState } = wishlistSlice.actions;
 export default wishlistSlice.reducer;
-
-// Made with Bob

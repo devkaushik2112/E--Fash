@@ -255,5 +255,3 @@ const AdminDashboard = () => {
 };
 
 export default AdminDashboard;
-
-// Made with Bob

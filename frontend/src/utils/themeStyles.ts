@@ -49,5 +49,3 @@ export const borderStyles = {
   primary: { borderColor: 'var(--border-primary)' },
   secondary: { borderColor: 'var(--border-secondary)' },
 };
-
-// Made with Bob

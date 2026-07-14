@@ -171,5 +171,3 @@ describe('Wishlist API', () => {
     });
   });
 });
-
-// Made with Bob

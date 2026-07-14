@@ -163,5 +163,3 @@ const authSlice = createSlice({
 
 export const { clearAuthState } = authSlice.actions;
 export default authSlice.reducer;
-
-// Made with Bob

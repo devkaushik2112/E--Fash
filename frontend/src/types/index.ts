@@ -103,5 +103,3 @@ export interface WishlistState {
   items: Product[];
   loading: boolean;
 }
-
-// Made with Bob

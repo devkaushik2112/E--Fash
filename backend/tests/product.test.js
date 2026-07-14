@@ -274,5 +274,3 @@ describe('Product API', () => {
     });
   });
 });
-
-// Made with Bob

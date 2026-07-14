@@ -12,5 +12,3 @@ router.delete('/', wishlistController.clearWishlist);
 router.delete('/:productId', wishlistController.removeFromWishlist);
 
 module.exports = router;
-
-// Made with Bob

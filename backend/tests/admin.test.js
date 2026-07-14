@@ -324,5 +324,3 @@ describe('Admin API', () => {
     });
   });
 });
-
-// Made with Bob

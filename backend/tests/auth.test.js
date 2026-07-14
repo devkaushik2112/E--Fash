@@ -160,5 +160,3 @@ describe('Authentication API', () => {
     });
   });
 });
-
-// Made with Bob

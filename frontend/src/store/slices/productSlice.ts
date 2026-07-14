@@ -74,5 +74,3 @@ const productSlice = createSlice({
 
 export const { clearCurrentProduct } = productSlice.actions;
 export default productSlice.reducer;
-
-// Made with Bob

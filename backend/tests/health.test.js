@@ -11,5 +11,3 @@ describe('Health Check', () => {
     expect(response.body.message).toBe('Server is running');
   });
 });
-
-// Made with Bob

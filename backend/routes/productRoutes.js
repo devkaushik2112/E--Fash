@@ -19,5 +19,3 @@ router.delete('/:id', protect, authorize('admin'), deleteProduct);
 router.post('/:id/reviews', protect, addReview);
 
 module.exports = router;
-
-// Made with Bob

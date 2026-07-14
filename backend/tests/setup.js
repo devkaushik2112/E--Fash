@@ -25,5 +25,3 @@ afterEach(async () => {
     await collections[key].deleteMany({});
   }
 });
-
-// Made with Bob

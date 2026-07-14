@@ -10,5 +10,3 @@ router.put('/password', protect, updatePassword);
 router.put('/language', protect, updateLanguage);
 
 module.exports = router;
-
-// Made with Bob

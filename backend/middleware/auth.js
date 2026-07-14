@@ -44,5 +44,3 @@ exports.admin = (req, res, next) => {
     return res.status(403).json({ message: 'Not authorized as admin' });
   }
 };
-
-// Made with Bob

@@ -321,5 +321,3 @@ const ProductDetail = () => {
 };
 
 export default ProductDetail;
-
-// Made with Bob

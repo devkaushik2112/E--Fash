@@ -498,5 +498,3 @@ describe('Order API', () => {
     });
   });
 });
-
-// Made with Bob

@@ -169,5 +169,3 @@ const Home = () => {
 };
 
 export default Home;
-
-// Made with Bob

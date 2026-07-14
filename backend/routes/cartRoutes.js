@@ -13,5 +13,3 @@ router.delete('/', cartController.clearCart);
 router.delete('/:itemId', cartController.removeFromCart);
 
 module.exports = router;
-
-// Made with Bob

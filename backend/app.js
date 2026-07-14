@@ -37,5 +37,3 @@ app.use((err, req, res, next) => {
 });
 
 module.exports = app;
-
-// Made with Bob
