@@ -1,0 +1,141 @@
+﻿# ============================================================
+# Dependencies
+# ============================================================
+node_modules/
+.pnp
+.pnp.js
+
+# ============================================================
+# Environment Variables
+# Keep .env.example — ignore everything else
+# ============================================================
+.env
+.env.local
+.env.development
+.env.development.local
+.env.test
+.env.test.local
+.env.production
+.env.production.local
+.env.staging
+.env.staging.local
+!.env.example
+
+# ============================================================
+# Build & Distribution Output
+# ============================================================
+dist/
+build/
+out/
+.output/
+
+# ============================================================
+# Test Coverage
+# ============================================================
+coverage/
+.nyc_output/
+
+# ============================================================
+# Logs
+# ============================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ============================================================
+# OS-Generated Files
+# ============================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================================
+# IDE & Editor Files
+# ============================================================
+.idea/
+*.iml
+*.iws
+*.ipr
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# ============================================================
+# Cache
+# ============================================================
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+.prettiercache
+.turbo/
+.next/
+.nuxt/
+.svelte-kit/
+
+# ============================================================
+# Temporary Files
+# ============================================================
+*.tmp
+*.temp
+tmp/
+temp/
+
+# ============================================================
+# Package Manager Debug / Lock (keep lock files)
+# ============================================================
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnpm-store/
+
+# ============================================================
+# Uploads & Generated User Content
+# ============================================================
+uploads/
+public/uploads/
+backend/uploads/
+
+# ============================================================
+# Runtime / Process Files
+# ============================================================
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# ============================================================
+# Compiled Binary Addons (Node native modules)
+# ============================================================
+build/Release
+
+# ============================================================
+# TypeScript incremental compilation cache
+# ============================================================
+*.tsbuildinfo
+
+# ============================================================
+# Vite specific
+# ============================================================
+.vite/
+
+# ============================================================
+# Bob tool internal files (not for version control)
+# ============================================================
+.bob/
